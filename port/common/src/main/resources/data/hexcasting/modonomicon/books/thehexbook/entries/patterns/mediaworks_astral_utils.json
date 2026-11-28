@@ -1,0 +1,46 @@
+{
+  "category": "hexcasting:patterns",
+  "condition": {
+    "advancement": "hexcasting:enlightenment",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:phantom_membrane"
+  },
+  "id": "hexcasting:patterns/mediaworks_astral_utils",
+  "name": "mediaworks.entry.astral_utils",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "mediaworks:astral_pos",
+      "input": "",
+      "op_id": "mediaworks:astral_pos",
+      "output": "guide.mediaworks.patterns.astral_utils.0.output",
+      "text": "guide.mediaworks.patterns.astral_utils.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "mediaworks:astral_look",
+      "input": "",
+      "op_id": "mediaworks:astral_look",
+      "output": "guide.mediaworks.patterns.astral_utils.1.output",
+      "text": "guide.mediaworks.patterns.astral_utils.1.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 15,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

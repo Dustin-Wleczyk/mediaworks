@@ -1,0 +1,46 @@
+{
+  "category": "hexcasting:interop",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "mod:moreiotas",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "id": "minecraft:red_dye"
+  },
+  "id": "hexcasting:interop/mediaworks_mediaworks_moreiotas",
+  "load_condition": {
+    "mod_id": "moreiotas",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "mediaworks.entry.mediaworks_moreiotas",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "mod:moreiotas",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.mediaworks.interop.mediaworks_moreiotas.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "mod:moreiotas",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.mediaworks.interop.mediaworks_moreiotas.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 0,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

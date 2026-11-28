@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "io.github.artynova.mediaworks.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "PlayerMediaShield",
+    "ForcedOvercastReciprocation",
+    "MediaConsumptionOrder",
+    "InfiniteCircleMediaReflection"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "projection.MouseMixin",
+    "projection.GameRendererMixin"
+  ]
+}

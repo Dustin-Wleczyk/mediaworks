@@ -1,0 +1,13 @@
+{
+  "condition": {
+    "mod_id": "mediaworks",
+    "type": "modonomicon:mod_loaded"
+  },
+  "description": "guide.mediaworks.patterns.macula.0.category_description",
+  "display_mode": "index",
+  "icon": {
+    "id": "minecraft:ender_eye"
+  },
+  "name": "mediaworks.entry.macula",
+  "sort_number": 2
+}

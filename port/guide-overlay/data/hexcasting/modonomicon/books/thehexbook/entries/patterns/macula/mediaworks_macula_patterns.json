@@ -1,0 +1,59 @@
+{
+  "category": "hexcasting:patterns/macula",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:painting"
+  },
+  "id": "hexcasting:patterns/macula/mediaworks_macula_patterns",
+  "name": "mediaworks.entry.macula_patterns",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "mediaworks:macula/add",
+      "input": "guide.mediaworks.patterns.macula.macula_patterns.0.input",
+      "op_id": "mediaworks:macula/add",
+      "output": "",
+      "text": "guide.mediaworks.patterns.macula.macula_patterns.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "mediaworks:macula/clear",
+      "input": "",
+      "op_id": "mediaworks:macula/clear",
+      "output": "",
+      "text": "guide.mediaworks.patterns.macula.macula_patterns.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "mediaworks:macula/dimensions",
+      "input": "",
+      "op_id": "mediaworks:macula/dimensions",
+      "output": "guide.mediaworks.patterns.macula.macula_patterns.2.output",
+      "text": "guide.mediaworks.patterns.macula.macula_patterns.2.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 1,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

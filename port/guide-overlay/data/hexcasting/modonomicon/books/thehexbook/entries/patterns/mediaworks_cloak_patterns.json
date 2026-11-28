@@ -1,0 +1,44 @@
+{
+  "category": "hexcasting:patterns",
+  "condition": {
+    "advancement": "mediaworks:find_cloak",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "mediaworks:magic_cloak"
+  },
+  "id": "hexcasting:patterns/mediaworks_cloak_patterns",
+  "name": "mediaworks.entry.cloak_patterns",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "mediaworks:find_cloak",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "mediaworks:cloak/read",
+      "input": "",
+      "op_id": "mediaworks:cloak/read",
+      "output": "guide.mediaworks.patterns.cloak_patterns.0.output",
+      "text": "guide.mediaworks.patterns.cloak_patterns.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "mediaworks:find_cloak",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.mediaworks.patterns.cloak_patterns.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 13,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

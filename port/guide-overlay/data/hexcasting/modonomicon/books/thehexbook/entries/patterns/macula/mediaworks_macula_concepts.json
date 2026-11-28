@@ -1,0 +1,64 @@
+{
+  "category": "hexcasting:patterns/macula",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:lectern"
+  },
+  "id": "hexcasting:patterns/macula/mediaworks_macula_concepts",
+  "name": "mediaworks.entry.macula_concepts",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.mediaworks.patterns.macula.macula_concepts.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "mediaworks:visages",
+      "text": "guide.mediaworks.patterns.macula.macula_concepts.1.text",
+      "title": "guide.mediaworks.patterns.macula.macula_concepts.1.title",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "mediaworks:macula_space",
+      "text": "guide.mediaworks.patterns.macula.macula_concepts.2.text",
+      "title": "guide.mediaworks.patterns.macula.macula_concepts.2.title",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "text": "guide.mediaworks.patterns.macula.macula_concepts.3.text",
+      "title": "guide.mediaworks.patterns.macula.macula_concepts.3.title",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 0,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

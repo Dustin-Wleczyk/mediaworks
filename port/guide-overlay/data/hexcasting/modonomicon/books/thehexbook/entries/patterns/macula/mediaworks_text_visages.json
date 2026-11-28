@@ -1,0 +1,57 @@
+{
+  "category": "hexcasting:patterns/macula",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:writable_book"
+  },
+  "id": "hexcasting:patterns/macula/mediaworks_text_visages",
+  "name": "mediaworks.entry.text_visages",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.mediaworks.patterns.macula.text_visages.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "mediaworks:visage/text/unbounded",
+      "input": "guide.mediaworks.patterns.macula.text_visages.1.input",
+      "op_id": "mediaworks:visage/text/unbounded",
+      "output": "guide.mediaworks.patterns.macula.text_visages.1.output",
+      "text": "guide.mediaworks.patterns.macula.text_visages.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "mediaworks:visage/text/bounded",
+      "input": "guide.mediaworks.patterns.macula.text_visages.2.input",
+      "op_id": "mediaworks:visage/text/bounded",
+      "output": "guide.mediaworks.patterns.macula.text_visages.2.output",
+      "text": "guide.mediaworks.patterns.macula.text_visages.2.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 4,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

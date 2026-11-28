@@ -1,0 +1,31 @@
+{
+  "category": "hexcasting:patterns/macula",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "texture": "minecraft:textures/mob_effect/blindness.png"
+  },
+  "id": "hexcasting:patterns/macula/mediaworks_black_eye",
+  "name": "mediaworks.entry.black_eye",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.mediaworks.patterns.macula.black_eye.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 3,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

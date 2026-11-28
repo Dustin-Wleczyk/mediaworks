@@ -1,0 +1,21 @@
+{
+  "description": {
+    "translate": "enchantment.mediaworks.media_shield"
+  },
+  "supported_items": "#mediaworks:cloak_enchantable",
+  "weight": 5,
+  "max_level": 4,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 10
+  },
+  "max_cost": {
+    "base": 6,
+    "per_level_above_first": 10
+  },
+  "anvil_cost": 2,
+  "slots": [
+    "head"
+  ],
+  "effects": {}
+}

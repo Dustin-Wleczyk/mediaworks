@@ -1,0 +1,21 @@
+{
+  "upstream": "https://github.com/artynova/mediaworks.git",
+  "pinned_revision": "f7c45ee52c1119711dad9b71006444b3e43d7d7b",
+  "original_notice_files": {
+    "LICENSE.md": "ceaad260512a109257947ebdf0710e5dd0c0486c06c199f87ab9ccd40abc3fe1",
+    "CREDITS.md": "10d835815fdf3e097578f259b0eb5e38428704c1671ae379635bfb385a604a0a"
+  },
+  "target": {
+    "minecraft": "26.3",
+    "neoforge": "26.3.0.98",
+    "java": 25
+  },
+  "reference_rc3_jar": "mediaworks-1.0.8+26.3.1.dev.sha256-1878dc06dbaa.jar",
+  "reference_rc3_sha256": "1878dc06dbaa0275f38ef7db3c4d5cecf659a927c60db58a8eb9d54725cafe7d",
+  "upstream_author_attribution": "Hunter and artynova (license holders named in the upstream README).",
+  "locked_input_manifest": "dependency-lock.json",
+  "additional_packaged_notices": [
+    "COPYING",
+    "UPSTREAM-ACKNOWLEDGEMENTS.md"
+  ]
+}

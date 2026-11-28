@@ -1,0 +1,17 @@
+{
+  "category": "hexcasting:patterns",
+  "category_to_open": "hexcasting:patterns/macula",
+  "condition": {
+    "mod_id": "mediaworks",
+    "type": "modonomicon:mod_loaded"
+  },
+  "icon": {
+    "id": "minecraft:ender_eye"
+  },
+  "id": "hexcasting:patterns/category_macula",
+  "name": "mediaworks.entry.macula",
+  "sort_number": 2,
+  "type": "modonomicon:category_link",
+  "x": 0,
+  "y": 0
+}

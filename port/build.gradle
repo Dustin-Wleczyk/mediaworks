@@ -1,0 +1,29 @@
+plugins { id 'hex.acceptance' }
+version = '1.0.8+26.3.1'
+
+apply from: rootProject.file('gradle/production-provider-lock.gradle')
+tasks.named('jar') { from('CREDITS.md') }
+
+evaluationDependsOn('common')
+def commonSources = project('common').sourceSets.main
+sourceSets.main {
+    java.setSrcDirs(['neoforge/src/main/java'])
+    kotlin.setSrcDirs(['neoforge/src/main/kotlin'])
+    resources.setSrcDirs(['common/src/main/resources', 'neoforge/src/main/resources'])
+}
+dependencies {
+    compileOnly project('common')
+}
+neoForge.mods.named('mediaworks') { sourceSet commonSources }
+tasks.named('jar', Jar) {
+    from commonSources.output.classesDirs
+    duplicatesStrategy = DuplicatesStrategy.FAIL
+}
+tasks.named('runAcceptanceServer') {
+    classpathProvider.setFrom(configurations.runtimeClasspath)
+}
+
+apply from: rootProject.file('gradle/guide-overlay.gradle')
+
+// Ship the corresponding project and asset notices with this addon.
+tasks.named('jar', Jar) { from('COPYING', 'UPSTREAM-ACKNOWLEDGEMENTS.md') }

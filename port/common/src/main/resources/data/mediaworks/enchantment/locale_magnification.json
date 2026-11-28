@@ -1,0 +1,61 @@
+{
+  "description": {
+    "translate": "enchantment.mediaworks.locale_magnification"
+  },
+  "supported_items": "#mediaworks:cloak_enchantable",
+  "weight": 1,
+  "max_level": 3,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 10
+  },
+  "max_cost": {
+    "base": 6,
+    "per_level_above_first": 10
+  },
+  "anvil_cost": 8,
+  "slots": [
+    "head"
+  ],
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "id": "mediaworks:locale_magnification",
+        "attribute": "hexcasting:ambit_radius",
+        "operation": "add_value",
+        "amount": {
+          "type": "minecraft:lookup",
+          "values": [
+            8,
+            16,
+            32.0,
+            40.0,
+            44.0,
+            46.0,
+            47.0,
+            47.5,
+            47.75,
+            47.875,
+            47.9375,
+            47.96875,
+            47.984375,
+            47.9921875,
+            47.99609375,
+            47.998046875,
+            47.9990234375,
+            47.99951171875,
+            47.999755859375,
+            47.9998779296875,
+            47.99993896484375,
+            47.999969482421875,
+            47.99998474121094,
+            47.99999237060547,
+            47.999996185302734,
+            47.99999809265137
+          ],
+          "fallback": 48
+        }
+      }
+    ]
+  }
+}

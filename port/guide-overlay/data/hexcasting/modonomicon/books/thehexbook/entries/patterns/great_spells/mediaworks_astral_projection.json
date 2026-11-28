@@ -1,0 +1,55 @@
+{
+  "category": "hexcasting:patterns/great_spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "texture": "mediaworks:textures/mob_effect/astral_projection.png"
+  },
+  "id": "hexcasting:patterns/great_spells/mediaworks_astral_projection",
+  "name": "mediaworks.entry.astral_projection",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "mediaworks:astral_projection",
+      "input": "guide.mediaworks.patterns.great_spells.astral_projection.0.input",
+      "op_id": "mediaworks:astral_projection",
+      "output": "",
+      "text": "guide.mediaworks.patterns.great_spells.astral_projection.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.mediaworks.patterns.great_spells.astral_projection.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "text": "guide.mediaworks.patterns.great_spells.astral_projection.2.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 5,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

@@ -1,0 +1,81 @@
+{
+  "category": "hexcasting:patterns",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "hexcasting:charged_amethyst"
+  },
+  "id": "hexcasting:patterns/mediaworks_media_query",
+  "name": "mediaworks.entry.media_patterns",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexcasting:get_media",
+      "input": "",
+      "op_id": "hexcasting:get_media",
+      "output": "guide.mediaworks.media_query.output",
+      "text": "mediaworks.page.media_patterns.get_media",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "mediaworks:get_entity_media",
+      "input": "guide.mediaworks.media_query.input",
+      "op_id": "mediaworks:get_entity_media",
+      "output": "guide.mediaworks.media_query.output",
+      "text": "mediaworks.page.media_patterns.get_entity_media.1",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "casting_items",
+      "text": "guide.mediaworks.media_query.details",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "mediaworks:get_pos_media",
+      "input": "guide.mediaworks.media_query.position.input",
+      "op_id": "mediaworks:get_pos_media",
+      "output": "guide.mediaworks.media_query.output",
+      "text": "mediaworks.page.media_patterns.get_pos_media.1",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "stored_casting_items",
+      "text": "mediaworks.page.media_patterns.get_pos_media.2",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 16,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}
