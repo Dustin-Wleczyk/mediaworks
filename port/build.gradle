@@ -27,3 +27,7 @@ apply from: rootProject.file('gradle/guide-overlay.gradle')
 
 // Ship the corresponding project and asset notices with this addon.
 tasks.named('jar', Jar) { from('COPYING', 'UPSTREAM-ACKNOWLEDGEMENTS.md') }
+
+dependencies {
+    acceptanceCompileOnly 'com.klikli_dev:modonomicon-26.3-neoforge:2.23.1'
+}

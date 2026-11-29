@@ -9,6 +9,7 @@ import at.petrak.hexcasting.api.casting.castables.Action;
 import at.petrak.hexcasting.api.casting.iota.IotaType;
 import at.petrak.hexcasting.api.casting.math.HexDir;
 import at.petrak.hexcasting.api.casting.math.HexPattern;
+import at.petrak.hexcasting.common.casting.actions.environment.OpGetMedia;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.resources.Identifier;
 import net.minecraft.sounds.SoundEvents;
@@ -62,7 +63,8 @@ public final class Mediaworks {
         register("macula/dimensions", "aawawaa", HexDir.NORTH_EAST, MaculaActions.DIMENSIONS);
         register("visage/text/unbounded", "aaqdwdwd", HexDir.NORTH_EAST, new TextVisageAction(false));
         register("visage/text/bounded", "aaqdwdwde", HexDir.NORTH_EAST, new TextVisageAction(true));
-        // The pinned base owns the original dde available-media signature.
+        // Keep the original Mediaworks ID. The base owns the ordinary drawing.
+        register("get_media", "dde", HexDir.WEST, OpGetMedia.INSTANCE);
         register("get_entity_media", "ddew", HexDir.WEST, MediaActions.ENTITY);
         register("get_pos_media", "ddewa", HexDir.WEST, MediaActions.POSITION);
         register("cloak/read", "adda", HexDir.EAST, MediaActions.CLOAK);
