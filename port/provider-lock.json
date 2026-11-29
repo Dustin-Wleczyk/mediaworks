@@ -1,8 +1,8 @@
 [
   {
-    "coordinate": "org.hexcasting.addons.fixture:moreiotas:0.1.2+26.3.1.sha256-52003067f183ad87db2809d83c93c907884a0f52da301186330be7ccd622e7ef",
-    "path": "org/hexcasting/addons/fixture/moreiotas/0.1.2+26.3.1.sha256-52003067f183ad87db2809d83c93c907884a0f52da301186330be7ccd622e7ef/moreiotas-0.1.2+26.3.1.sha256-52003067f183ad87db2809d83c93c907884a0f52da301186330be7ccd622e7ef.jar",
-    "sha256": "52003067f183ad87db2809d83c93c907884a0f52da301186330be7ccd622e7ef",
+    "coordinate": "org.hexcasting.addons.fixture:moreiotas:0.1.2+26.3.1.r34.b22010d34be5",
+    "path": "org/hexcasting/addons/fixture/moreiotas/0.1.2+26.3.1.r34.b22010d34be5/moreiotas-0.1.2+26.3.1.r34.b22010d34be5.jar",
+    "sha256": "b22010d34be5f102fb53a581b61bb2f2c98eaa11b4a68b5012c503daca08ea74",
     "scope": "mediaworks-runtime",
     "runtimeName": "moreiotas-0.1.2+26.3.1.jar",
     "runtimeFlag": "mediaworks.moreIotasAcceptance"
