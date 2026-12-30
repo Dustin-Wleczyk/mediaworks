@@ -28,7 +28,7 @@ MoreIotas `[0.1.2+26.3.1]`
 
 ### Pinned local build and verification inputs
 
-- `at.petrak.hexcasting:hexcasting:1.0.0+26.3.r35.2c710261421d` (pinned-base)
+- `at.petrak.hexcasting:hexcasting:1.0.0+26.3.r35.8c7ca0dc8cf1` (pinned-base)
 - `maven.modrinth:geckolib:5.5.7` (mediaworks-runtime)
 - `org.hexcasting.addons.fixture:moreiotas:0.1.2+26.3.1.r34.b22010d34be5` (mediaworks-runtime)
 
